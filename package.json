@@ -2,6 +2,19 @@
   "name": "mini-blog-pro",
   "version": "0.1.0",
   "private": true,
+  "description": "A SEO-optimized blog platform built with Next.js App Router, Server Components, Server Actions, and API routes.",
+  "homepage": "https://github.com/rsinha488/MiniBlog-Pro-Full-Stack-Next.js-Blog-Platform#readme",
+  "bugs": {
+    "url": "https://github.com/rsinha488/MiniBlog-Pro-Full-Stack-Next.js-Blog-Platform/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/rsinha488/MiniBlog-Pro-Full-Stack-Next.js-Blog-Platform.git"
+  },
+  "license": "ISC",
+  "author": "Ruchi Sinha",
+  "type": "module",
+  "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
